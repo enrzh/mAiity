@@ -6,35 +6,54 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'">
   <title>mAiity | Vorerst eingestellt</title>
-  <meta name="description" content="Vorerst eingestellt. mAiity war eine Karten- und Navigationsapp für Web und iPhone.">
+  <meta name="description" content="Vorerst eingestellt. Mit mAiity konnte man im Web und auf dem iPhone Orte suchen, speichern und Routen planen.">
   <link rel="canonical" href="https://enrzh.github.io/mAiity/de/">
   <link rel="alternate" hreflang="en" href="https://enrzh.github.io/mAiity/">
   <link rel="alternate" hreflang="de" href="https://enrzh.github.io/mAiity/de/">
   <link rel="alternate" hreflang="x-default" href="https://enrzh.github.io/mAiity/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="mAiity | Vorerst eingestellt">
-  <meta property="og:description" content="Vorerst eingestellt. mAiity war eine Karten- und Navigationsapp für Web und iPhone.">
+  <meta property="og:description" content="Vorerst eingestellt. Mit mAiity konnte man im Web und auf dem iPhone Orte suchen, speichern und Routen planen.">
   <meta property="og:url" content="https://enrzh.github.io/mAiity/de/">
-  <meta property="og:image" content="https://enrzh.github.io/mAiity/icon.png">
+  <meta property="og:image" content="https://enrzh.github.io/mAiity/map-paper.jpg">
   <link rel="icon" href="../icon.png">
   <link rel="stylesheet" href="../site.css">
 </head>
-<body>
-<header class="shell header">
-  <a href="https://aiity.de">aiity.de</a>
+<body class="mAiity">
+<header><div class="shell header">
+  <a class="brand" href="./"><img src="../icon.png" width="36" height="36" alt="">mAiity</a>
+  <nav><a href="#features">Funktionen</a> <a href="#build">Bauen</a></nav>
   <a href="../" lang="en" hreflang="en">English</a>
-</header>
-<main id="main">
+  <a class="button primary" href="https://github.com/enrzh/mAiity">Quelltext</a>
+</div></header>
+<main id="main" class="shell">
   <aside class="shell archive"><strong>Vorerst eingestellt</strong>
-    Die Entwicklung ruht. Es gibt keine Updates. Die App ist nicht im App Store verfügbar.
-    Der Quelltext bleibt einsehbar.
-  </aside>
-  
-  <h1><img src="../icon.png" width="72" height="72" alt="">mAiity</h1>
-  <p class="lede">mAiity war eine Karten- und Navigationsapp für Web und iPhone.</p>
-  <p>Man konnte Orte suchen, speichern und Routen planen. Zur Wahl standen Apple Maps und eigene Kartenstile mit MapLibre. Die Website maps.aiity.de ist abgeschaltet.</p>
-  <p class="links"><a href="https://github.com/enrzh/mAiity">Quelltext ansehen</a></p>
+    Keine Updates. Nicht im App Store erhältlich.</aside><div class="intro"><h1>Berlin in drei Kartenstilen</h1><p>Mit mAiity konnte man im Web und auf dem iPhone Orte suchen, speichern und Routen planen.</p>
+    <div class="actions"><a class="button primary" href="#features">Kartenstile</a>
+    <a class="button" href="#build">Selbst bauen</a></div>
+    <fieldset class="switch"><legend>Kartenansicht</legend>
+    <input type="radio" name="view" id="v0" checked><label for="v0">Papier</label><input type="radio" name="view" id="v1"><label for="v1">Dunkel</label><input type="radio" name="view" id="v2"><label for="v2">Klötzchen</label>
+    <div class="views"><figure><img src="../map-paper.jpg" width="1440" height="656" alt="Berliner Straßennetz auf hellem Papier"><figcaption>© OpenStreetMap contributors, Protomaps</figcaption></figure><figure><img src="../map-dark.jpg" width="1440" height="656" alt="Berliner Zentrum mit hellen Straßen auf dunkler Karte"><figcaption>© OpenStreetMap contributors, Protomaps</figcaption></figure><figure><img src="../map-blocks.jpg" width="1440" height="442" alt="Berliner Häuser als Klötzchen an der Spree"><figcaption>© OpenStreetMap contributors, Protomaps, Terrain Tiles (AWS Open Data)</figcaption></figure></div>
+  </fieldset></div>
+    <section class="split feature" id="features"><div><h2>Ein Stil für Web und iPhone</h2>
+      <p>Beim Wechsel des Kartenstils blieben die Bedienelemente für Suche und Navigation an ihrem Platz.</p><p>Beide Ansichten nutzten dieselbe Stildatei. Wer dort etwa die Farbe der Spree änderte, legte damit die Wasserfarbe für beide fest.</p></div>
+      <figure><img src="../map-phone.jpg" width="402" height="860" alt="Papierkarte von Berlin mit Suchfeld auf dem Handy" loading="lazy"><figcaption>© OpenStreetMap contributors, Protomaps</figcaption></figure></section>
+    <section><h2>Eigene Kartendaten</h2>
+      <p>Für die eigenen Stile kamen Straßen, Gebäude und Gewässer aus OpenStreetMap. Mit Protomaps ließ sich ein Gebiet als PMTiles-Datei speichern. Wer diese Datei selbst bereitstellte, bestimmte damit den Kartenausschnitt.</p></section>
+    <section><h2>Im Stilpaket „Papier“</h2>
+      <div class="cards"><article><h3>pack.json</h3><p>Hier standen Name und Version des Pakets, die Farben der Vorschau und der Pfad zur Stildatei.</p></article><article><h3>style.json</h3><p>Diese Datei ordnete die Ebenen an. Sie bestimmte etwa, wie sich Straßen vom hellen Hintergrund abhoben.</p></article><article><h3>sprite.png</h3><p>Das Bild enthielt Papierkörnung und Schraffur. In sprite.json standen die Positionen beider Muster.</p></article></div></section>
+    <section id="build"><h2>Web und iPhone bauen</h2><p>Die Website ist abgeschaltet. Der Quelltext ist einsehbar. Die erste Befehlsgruppe baut die Webversion, die zweite erzeugt mit XcodeGen das iPhone-Projekt und öffnet es in Xcode. Für die Karte braucht man erreichbare Datenquellen.</p><pre><code>cd web
+npm install
+npm run build
+
+cd ../ios
+xcodegen generate
+open MapsApp.xcodeproj</code></pre>
+    <div class="actions"><a class="button primary" href="https://github.com/enrzh/mAiity">Quelltext einsehbar</a></div></section>
+
 </main>
+<nav class="shell more"><strong>Mehr von aiity</strong>
+    <a href="https://enrzh.github.io/Day/">Day</a> <a href="https://enrzh.github.io/sAiity/">Syllivra</a> <a href="https://enrzh.github.io/pass-y/">Pass-Y</a> <a href="https://enrzh.github.io/cookie-sync/">Cookie Sync</a> <a href="https://enrzh.github.io/leanium/de/">Leanium</a> <a href="https://enrzh.github.io/aiity/de/">aiity (Chat)</a> <a href="https://enrzh.github.io/hAiity/de/">hAiity</a></nav>
 <footer class="shell footer">
   <a href="https://aiity.de">aiity.de</a>
   <a href="https://aiity.de/impressum">Impressum</a>

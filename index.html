@@ -6,35 +6,54 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'">
   <title>mAiity | Discontinued for now</title>
-  <meta name="description" content="Discontinued for now. mAiity was a map and navigation app for the web and iPhone.">
+  <meta name="description" content="Discontinued for now. With mAiity you could search for places, save them and plan routes on the web and iPhone.">
   <link rel="canonical" href="https://enrzh.github.io/mAiity/">
   <link rel="alternate" hreflang="en" href="https://enrzh.github.io/mAiity/">
   <link rel="alternate" hreflang="de" href="https://enrzh.github.io/mAiity/de/">
   <link rel="alternate" hreflang="x-default" href="https://enrzh.github.io/mAiity/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="mAiity | Discontinued for now">
-  <meta property="og:description" content="Discontinued for now. mAiity was a map and navigation app for the web and iPhone.">
+  <meta property="og:description" content="Discontinued for now. With mAiity you could search for places, save them and plan routes on the web and iPhone.">
   <meta property="og:url" content="https://enrzh.github.io/mAiity/">
-  <meta property="og:image" content="https://enrzh.github.io/mAiity/icon.png">
+  <meta property="og:image" content="https://enrzh.github.io/mAiity/map-paper.jpg">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="site.css">
 </head>
-<body>
-<header class="shell header">
-  <a href="https://aiity.de">aiity.de</a>
+<body class="mAiity">
+<header><div class="shell header">
+  <a class="brand" href="./"><img src="icon.png" width="36" height="36" alt="">mAiity</a>
+  <nav><a href="#features">Features</a> <a href="#build">Build</a></nav>
   <a href="de/" lang="de" hreflang="de">Deutsch</a>
-</header>
-<main id="main">
+  <a class="button primary" href="https://github.com/enrzh/mAiity">Source</a>
+</div></header>
+<main id="main" class="shell">
   <aside class="shell archive"><strong>Discontinued for now</strong>
-    Development has stopped. There are no updates. The app is unavailable on the App Store.
-    The source code remains available.
-  </aside>
-  
-  <h1><img src="icon.png" width="72" height="72" alt="">mAiity</h1>
-  <p class="lede">mAiity was a map and navigation app for the web and iPhone.</p>
-  <p>You could search for places, save them and plan routes. You could switch between Apple Maps and your own MapLibre styles. The website at maps.aiity.de has been shut down.</p>
-  <p class="links"><a href="https://github.com/enrzh/mAiity">View source</a></p>
+    No updates. Unavailable on the App Store.</aside><div class="intro"><h1>Berlin in three styles</h1><p>With mAiity you could search for places, save them and plan routes on the web and iPhone.</p>
+    <div class="actions"><a class="button primary" href="#features">Map styles</a>
+    <a class="button" href="#build">Build it yourself</a></div>
+    <fieldset class="switch"><legend>Map view</legend>
+    <input type="radio" name="view" id="v0" checked><label for="v0">Paper</label><input type="radio" name="view" id="v1"><label for="v1">Dark</label><input type="radio" name="view" id="v2"><label for="v2">Blocks</label>
+    <div class="views"><figure><img src="map-paper.jpg" width="1440" height="656" alt="Berlin streets on a warm paper background"><figcaption>© OpenStreetMap contributors, Protomaps</figcaption></figure><figure><img src="map-dark.jpg" width="1440" height="656" alt="Central Berlin with pale streets on a dark map"><figcaption>© OpenStreetMap contributors, Protomaps</figcaption></figure><figure><img src="map-blocks.jpg" width="1440" height="442" alt="Berlin buildings in blocks along the Spree"><figcaption>© OpenStreetMap contributors, Protomaps, Terrain Tiles (AWS Open Data)</figcaption></figure></div>
+  </fieldset></div>
+    <section class="split feature" id="features"><div><h2>One style for web and iPhone</h2>
+      <p>You could change the look of the map and keep the same search and navigation controls.</p><p>Both views used the same style file. Changing the colour of the Spree there set the water colour for both screens.</p></div>
+      <figure><img src="map-phone.jpg" width="402" height="860" alt="Paper map of Berlin with a search field on a phone" loading="lazy"><figcaption>© OpenStreetMap contributors, Protomaps</figcaption></figure></section>
+    <section><h2>Hosting the map data</h2>
+      <p>The custom styles drew streets, buildings and water from OpenStreetMap. You could select a region from Protomaps and host it yourself as a PMTiles file. That choice set the boundaries of your map.</p></section>
+    <section><h2>Inside the Paper style pack</h2>
+      <div class="cards"><article><h3>pack.json</h3><p>This file listed the name and version, preview colours and the path to the style file.</p></article><article><h3>style.json</h3><p>This file set the order of the layers and defined how roads stood out against the pale background.</p></article><article><h3>sprite.png</h3><p>One image held paper grain and pencil hatching. The matching sprite.json file gave the position of each pattern.</p></article></div></section>
+    <section id="build"><h2>Build for web and iPhone</h2><p>The website has closed. The source remains available to read. The first group builds the web client. The second uses XcodeGen to create the iPhone project and opens it in Xcode. The map needs reachable data sources.</p><pre><code>cd web
+npm install
+npm run build
+
+cd ../ios
+xcodegen generate
+open MapsApp.xcodeproj</code></pre>
+    <div class="actions"><a class="button primary" href="https://github.com/enrzh/mAiity">View source</a></div></section>
+
 </main>
+<nav class="shell more"><strong>More from aiity</strong>
+    <a href="https://enrzh.github.io/Day/en/">Day</a> <a href="https://enrzh.github.io/sAiity/">Syllivra</a> <a href="https://enrzh.github.io/pass-y/en/">Pass-Y</a> <a href="https://enrzh.github.io/cookie-sync/">Cookie Sync</a> <a href="https://enrzh.github.io/leanium/">Leanium</a> <a href="https://enrzh.github.io/aiity/">aiity (Chat)</a> <a href="https://enrzh.github.io/hAiity/">hAiity</a></nav>
 <footer class="shell footer">
   <a href="https://aiity.de">aiity.de</a>
   <a href="https://aiity.de/impressum">Legal notice</a>
