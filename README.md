@@ -1,37 +1,40 @@
-# mAiity (DISCONTINUED for now)
+<p align="center">
+  <img src="https://enrzh.github.io/mAiity/icon.png" width="96" alt="mAiity icon">
+</p>
 
-**Maps that stay yours — and still look the way you want.** Search, save places,
-route, and navigate on web and iPhone, with **Apple Maps** and **custom visual
-packs** as equal providers.
+# mAiity
 
-> **Status: on ice.** There is no site up at the moment — maps.aiity.de no
-> longer resolves. Web and iOS both build from this repo.
-> No Google Maps tiles. Texture packs and race mode are first-class features,
-> not demos bolted on the side.
+mAiity is a map app for finding places, saving locations and planning routes on the web and iPhone.
 
----
+[Website](https://enrzh.github.io/mAiity/) · [Website in German](https://enrzh.github.io/mAiity/de/) · [aiity.de](https://aiity.de/)
 
-## One-liner (for listings)
+<p align="center">
+  <img src="https://enrzh.github.io/mAiity/map-blocks.jpg" width="100%" alt="Berlin buildings shown as blocks along the Spree">
+</p>
 
-> **mAiity** — map-first discovery and navigation on web and iPhone. Apple Maps
-> or your own style packs; same product on both platforms.
+<p align="center">
+  <img src="https://enrzh.github.io/mAiity/map-paper.jpg" width="49%" alt="Berlin streets on a paper map">
+  <img src="https://enrzh.github.io/mAiity/map-dark.jpg" width="49%" alt="Central Berlin with pale streets on a dark background">
+</p>
 
-## Short description (aiity / sAiity length)
+<p align="center">
+  <img src="https://enrzh.github.io/mAiity/map-phone.jpg" width="22%" alt="Paper map of Berlin with a search field on iPhone">
+</p>
 
-**mAiity** is a map-first app for finding places, searching addresses, browsing
-nearby categories, saving locations, and navigating. You can switch between
-native **Apple Maps** and **custom MapLibre styles** (swappable texture packs
-from tiles you control) without the UI changing personality. Success means
-search, location, camera, saved places, navigation, and optional **race mode**
-on car routes behave the same way regardless of which renderer is active.
+© OpenStreetMap contributors, Protomaps
 
-Part of the **aiity** family:
+> **Development is paused.** There is no public instance.
+> You can build the [web](#run-the-web-client) and [iPhone](#ios) clients from this repository.
 
-| | |
+Switch between Apple Maps and custom MapLibre styles without changing the
+search or navigation controls. You can browse nearby places, search by
+address and use race mode on driving routes.
+
+| aiity family | What it does |
 |---|---|
-| **aiity** | Chat with agents that work together — mini-tools get built instead of installed. |
-| **sAiity** | Subtitles for whatever your Mac is playing. Fully on-device. |
-| **mAiity** | Map-first discovery and navigation — Apple Maps or your packs, web + iOS. |
+| **aiity** | Chat with AI agents and build small tools in the conversation. |
+| **[Syllivra](https://enrzh.github.io/sAiity/)** | Generate subtitles locally for audio playing on your Mac. |
+| **mAiity** | Find places and navigate on the web and iPhone. |
 
 ---
 
@@ -115,7 +118,6 @@ as the web. (Uses the `pmtiles://` scheme, supported by MapLibre Native iOS.)
 
 ## Roadmap
 
-- **Phase 0 (here):** one style, both clients, your tiles + POIs.
-- **Phase 1:** the `.mappack` texture-pack format + packager CLI + manager UI.
-- **Phase 2:** offline downloads + Android + StoreKit (`hasPro` gate, €1/mo · €10/yr).
-- **Phase 3:** pack marketplace (registry on NAS, signed packs).
+**Phase 0** uses one shared map style for both clients, with your own tiles and points of interest.
+
+Plans included tools for creating and managing texture packs, offline downloads and an Android client.
